@@ -1,4 +1,4 @@
-# Wiki Home Page: Student Name ID: 21900000
+# Wiki Home Page: Student Name: Alex Clements ID: 21922124
 
 ## Course: BSc Computing and Web Development
 A paragraph of your interests in computing and why you enrolled in your course
