@@ -73,5 +73,5 @@ The Application should:
 1. The application should prevent from selecting two of the same from distance and to distance. Eg. Convert metres to metres.
 2. The application should cut off at 3 decimal places to prevent from an answer like 0.00084846.
 3. The application should prevent the user from inserting anything less than 1 unit. eg. 0 metres to feet.
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+4. The application should prevent the user from typing in anything other than miles, metres or feet. Currently they can type in anything and the application will not recognise this as an issue.
+5. The application should prevent the user from typing in anything other than a number. Currently they can type in 'two' when the application requests a distance to convert from.
