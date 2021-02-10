@@ -23,6 +23,7 @@ The Application should:
 4. <s>Convert the from distance entered into the to distance using the selected units.</s>
 5. <s>Output the distance in the to distance units.</s>
 ## Design: UML Activity Diagram
+![Screen Shot](https://github.com/clements1992/CO453ConsoleApps/blob/master/ConsoleAppProject/TestingImages/UML%20Class%20Diagram.png)
 ### Stage 1
 ![Activity Diagram](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/AD_MilesToFeet.jpg)
 ### Stage 3
