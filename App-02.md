@@ -55,10 +55,10 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Metric Test | miles = 1.0 | 5280 | 5280 | ok |
-| 02 | Metric Test | miles = 2.0 | 10560 | 10560 | ok |
-| 03 | Metric Test | feet = 5280 | 1.0 | 1 | ok |
-| 04 | Metric Test | feet = 10560 | 2.0 | 2 | ok |
+| 01 | Metric - Underweight | 45kg 152cm | 5280 | 5280 | ok |
+| 02 | Metric - Underweight | 54kg 170cm | 10560 | 10560 | ok |
+| 03 | Metric - Healthy | 59kg 154cm | 1.0 | 1 | ok |
+| 04 | Metric - Healthy | 65kg 187cm | 2.0 | 2 | ok |
 | 05 | Metric Test | miles = 1.0 | 1609.34 | 1609.34 | ok |
 | 06 | Metric Test | miles = 1.0 | 3218.69 | 3218.69 | ok |
 | 07 | Metric Test | metres = 1609.34 | 1.0 | 1 | ok |
