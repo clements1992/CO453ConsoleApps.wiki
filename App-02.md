@@ -51,7 +51,35 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 ### BMI Chart Used
 ![BMI Chart](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/BMI_Chart.jpg)
 ### Black Box **OR** Unit Tests (48 Marks)
-*The student should either create a table of Black Box tests which tests the lowest and highest values for each health category and for each unit system (Metric and Imperial) (24 tests) OR should create 24 Unit tests*     
+*The student should either create a table of Black Box tests which tests the lowest and highest values for each health category and for each unit system (Metric and Imperial) (24 tests) OR should create 24 Unit tests*
+
+| Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
+|:---:|-----|------|------|------|------|
+| 01 | Metric Test | miles = 1.0 | 5280 | 5280 | ok |
+| 02 | Metric Test | miles = 2.0 | 10560 | 10560 | ok |
+| 03 | Metric Test | feet = 5280 | 1.0 | 1 | ok |
+| 04 | Metric Test | feet = 10560 | 2.0 | 2 | ok |
+| 05 | Metric Test | miles = 1.0 | 1609.34 | 1609.34 | ok |
+| 06 | Metric Test | miles = 1.0 | 3218.69 | 3218.69 | ok |
+| 07 | Metric Test | metres = 1609.34 | 1.0 | 1 | ok |
+| 08 | Metric Test | metres = 3218.69 | 2.0 | 2 | ok |
+| 09 | Metric Test | metres = 1.0 | 3.28084 | 3.28084 | ok |
+| 10 | Metric Test | metres = 2.0 | 6.56168 | 6.56168 | ok |
+| 11 | Metric Test | feet = 3.28084 | 1.0 | 1 | ok |
+| 12 | Metric Test | feet = 6.56168 | 2.0 | 2 | ok |
+| 13 | Feet to Miles | feet = 5280 | 1.0 | 1 | ok |
+| 14 | Feet to Miles | feet = 10560 | 2.0 | 2 | ok |
+| 15 | Miles to Metres | miles = 1.0 | 1609.34 | 1609.34 | ok |
+| 16 | Miles to Metres | miles = 1.0 | 3218.69 | 3218.69 | ok |
+| 17 | Metres to Miles | metres = 1609.34 | 1.0 | 1 | ok |
+| 18 | Miles to Metres | metres = 3218.69 | 2.0 | 2 | ok |
+| 19 | Metres to Feet | metres = 1.0 | 3.28084 | 3.28084 | ok |
+| 20 | Metres to Feet | metres = 2.0 | 6.56168 | 6.56168 | ok |
+| 21 | Feet to Metres | feet = 3.28084 | 1.0 | 1 | ok |
+| 22 | Feet to Metres | feet = 6.56168 | 2.0 | 2 | ok |
+| 23 | Feet to Metres | feet = 3.28084 | 1.0 | 1 | ok |
+| 24 | Feet to Metres | feet = 6.56168 | 2.0 | 2 | ok |
+
 *Alternatively one unit system could be tested using Black Box tests and the other using Unit Tests.  This must be shared if working as pair programmers*
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
