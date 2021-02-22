@@ -59,26 +59,12 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 | 02 | Metric - Underweight | 54kg 170cm | 10560 | 10560 | ok |
 | 03 | Metric - Healthy | 59kg 154cm | 1.0 | 1 | ok |
 | 04 | Metric - Healthy | 65kg 187cm | 2.0 | 2 | ok |
-| 05 | Metric Test | miles = 1.0 | 1609.34 | 1609.34 | ok |
-| 06 | Metric Test | miles = 1.0 | 3218.69 | 3218.69 | ok |
-| 07 | Metric Test | metres = 1609.34 | 1.0 | 1 | ok |
-| 08 | Metric Test | metres = 3218.69 | 2.0 | 2 | ok |
-| 09 | Metric Test | metres = 1.0 | 3.28084 | 3.28084 | ok |
-| 10 | Metric Test | metres = 2.0 | 6.56168 | 6.56168 | ok |
-| 11 | Metric Test | feet = 3.28084 | 1.0 | 1 | ok |
-| 12 | Metric Test | feet = 6.56168 | 2.0 | 2 | ok |
-| 13 | Feet to Miles | feet = 5280 | 1.0 | 1 | ok |
-| 14 | Feet to Miles | feet = 10560 | 2.0 | 2 | ok |
-| 15 | Miles to Metres | miles = 1.0 | 1609.34 | 1609.34 | ok |
-| 16 | Miles to Metres | miles = 1.0 | 3218.69 | 3218.69 | ok |
-| 17 | Metres to Miles | metres = 1609.34 | 1.0 | 1 | ok |
-| 18 | Miles to Metres | metres = 3218.69 | 2.0 | 2 | ok |
-| 19 | Metres to Feet | metres = 1.0 | 3.28084 | 3.28084 | ok |
-| 20 | Metres to Feet | metres = 2.0 | 6.56168 | 6.56168 | ok |
-| 21 | Feet to Metres | feet = 3.28084 | 1.0 | 1 | ok |
-| 22 | Feet to Metres | feet = 6.56168 | 2.0 | 2 | ok |
-| 23 | Feet to Metres | feet = 3.28084 | 1.0 | 1 | ok |
-| 24 | Feet to Metres | feet = 6.56168 | 2.0 | 2 | ok |
+| 05 | Metric - Overweight | 70kg 154cm | 1609.34 | 1609.34 | ok |
+| 06 | Metric - Overweight | 77kg 160cm | 3218.69 | 3218.69 | ok |
+| 07 | Metric - Obese | 79kg 162cm | 1.0 | 1 | ok |
+| 08 | Metric - Obese | 86kg 167cm | 2.0 | 2 | ok |
+| 09 | Metric - Extremely obese | 93kg 152cm | 3.28084 | 3.28084 | ok |
+| 10 | Metric - Extremely obese | 97kg 154cm | 6.56168 | 6.56168 | ok |
 
 *Alternatively one unit system could be tested using Black Box tests and the other using Unit Tests.  This must be shared if working as pair programmers*
 ## Evaluation (20 Marks)
