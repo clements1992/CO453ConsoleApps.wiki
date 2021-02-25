@@ -54,16 +54,16 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Metric - Underweight | 45kg 157cm | 5280 | 5280 | ok |
-| 02 | Metric - Underweight | 68kg 193cm | 10560 | 10560 | ok |
-| 03 | Metric - Healthy | 45kg 152cm | 1.0 | 1 | ok |
-| 04 | Metric - Healthy | 90kg 193cm | 2.0 | 2 | ok |
-| 05 | Metric - Overweight | 59kg 152cm | 1609.34 | 1609.34 | ok |
-| 06 | Metric - Overweight | 97kg 193cm | 3218.69 | 3218.69 | ok |
-| 07 | Metric - Obese | 70kg 152cm | 1.0 | 1 | ok |
-| 08 | Metric - Obese | 97kg 180cm | 2.0 | 2 | ok |
-| 09 | Metric - Extremely Obese | 93kg 152cm | 3.28084 | 3.28084 | ok |
-| 10 | Metric - Extremely Obese | 97kg 154cm | 6.56168 | 6.56168 | ok |
+| 01 | Metric - Underweight | 45kg 157cm | 18 |  |  |
+| 02 | Metric - Underweight | 68kg 193cm | 18 |  |  |
+| 03 | Metric - Healthy | 45kg 152cm | 19 |  |  |
+| 04 | Metric - Healthy | 90kg 193cm | 24 |  |  |
+| 05 | Metric - Overweight | 59kg 152cm | 25 |  |  |
+| 06 | Metric - Overweight | 97kg 193cm | 26 |  |  |
+| 07 | Metric - Obese | 70kg 152cm | 30 |  |  |
+| 08 | Metric - Obese | 97kg 180cm | 30 |  |  |
+| 09 | Metric - Extremely Obese | 93kg 152cm | 40 |  |  |
+| 10 | Metric - Extremely Obese | 97kg 154cm | 40 |  |  |
 | 11 | Metric Test | feet = 3.28084 | 1.0 | 1 | ok |
 | 12 | Metric Test | feet = 6.56168 | 2.0 | 2 | ok |
 | 13 | Feet to Miles | feet = 5280 | 1.0 | 1 | ok |
