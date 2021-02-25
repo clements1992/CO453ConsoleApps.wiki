@@ -64,20 +64,16 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 | 08 | Metric - Obese | 97kg 180cm | 30 |  |  |
 | 09 | Metric - Extremely Obese | 93kg 152cm | 40 |  |  |
 | 10 | Metric - Extremely Obese | 97kg 154cm | 40 |  |  |
-| 11 | Metric Test | feet = 3.28084 | 1.0 | 1 | ok |
-| 12 | Metric Test | feet = 6.56168 | 2.0 | 2 | ok |
-| 13 | Feet to Miles | feet = 5280 | 1.0 | 1 | ok |
-| 14 | Feet to Miles | feet = 10560 | 2.0 | 2 | ok |
-| 15 | Miles to Metres | miles = 1.0 | 1609.34 | 1609.34 | ok |
-| 16 | Miles to Metres | miles = 1.0 | 3218.69 | 3218.69 | ok |
-| 17 | Metres to Miles | metres = 1609.34 | 1.0 | 1 | ok |
-| 18 | Miles to Metres | metres = 3218.69 | 2.0 | 2 | ok |
-| 19 | Metres to Feet | metres = 1.0 | 3.28084 | 3.28084 | ok |
-| 20 | Metres to Feet | metres = 2.0 | 6.56168 | 6.56168 | ok |
-| 21 | Feet to Metres | feet = 3.28084 | 1.0 | 1 | ok |
-| 22 | Feet to Metres | feet = 6.56168 | 2.0 | 2 | ok |
-| 23 | Feet to Metres | feet = 3.28084 | 1.0 | 1 | ok |
-| 24 | Feet to Metres | feet = 6.56168 | 2.0 | 2 | ok |
+| 01 | Imperial - Underweight | 45kg 157cm | 18 |  |  |
+| 02 | Imperial - Underweight | 68kg 193cm | 18 |  |  |
+| 03 | Imperial - Healthy | 45kg 152cm | 19 |  |  |
+| 04 | Imperial - Healthy | 90kg 193cm | 24 |  |  |
+| 05 | Imperial - Overweight | 59kg 152cm | 25 |  |  |
+| 06 | Imperial - Overweight | 97kg 193cm | 26 |  |  |
+| 07 | Imperial - Obese | 70kg 152cm | 30 |  |  |
+| 08 | Imperial - Obese | 97kg 180cm | 30 |  |  |
+| 09 | Imperial - Extremely Obese | 93kg 152cm | 40 |  |  |
+| 10 | Imperial - Extremely Obese | 97kg 154cm | 40 |  |  |
 
 *Alternatively one unit system could be tested using Black Box tests and the other using Unit Tests.  This must be shared if working as pair programmers*
 ## Evaluation (20 Marks)
