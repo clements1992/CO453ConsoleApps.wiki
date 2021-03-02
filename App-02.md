@@ -81,5 +81,5 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 1. When the BMi converter tells the user the catagory they fit into, there are no spaces between the text - beingunderweight for example. To make this look more proffesional this will need to be resolved.
 2. There is too much dead space between the BAME message and the user results.
 3. The methods for requesting height and weight are two separate methods, this could be refactored to be into one method.
-4. 
-5. Improvement, Extension or limitation
+4. The app needs a quit function
+5. To improve the app further a range of colors/graphics should be used. Images could be used for the webb app.
