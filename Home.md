@@ -1,7 +1,7 @@
 # Wiki Home Page: Student Name: Alex Clements ID: 21922124
 
 ## Course: BSc Computing and Web Development
-A paragraph of your interests in computing and why you enrolled in your course
+
 ## CO453 Lesson : Thu 10:30 Derek
 ## Course Work Assessment Part A
 1. [App01: Distance Converter]()   
