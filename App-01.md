@@ -71,9 +71,9 @@ The Application should:
 ## Invalid Data
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Invalid distance | miles = 1.0m | Error Message |  | |
-| 02 | Invalid unit | choice = 55 | Error Message |  | |
-| 03 | Invalid number | choice = "miles" | Error Message |  | |
+| 01 | Invalid distance | miles = 1.0m | Error Message | App crashes | Add code to correct |
+| 02 | Invalid unit | choice = 55 | Error Message | App continues with no correct choice | Add code to correct |
+| 03 | Invalid number | choice = "miles" | Error Message | App crashes | Add code to correct |
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
 1. The application should prevent from selecting two of the same from distance and to distance. Eg. Convert metres to metres.
