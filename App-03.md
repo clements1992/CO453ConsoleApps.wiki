@@ -39,7 +39,7 @@ The first version of this application will allow a tutor to enter a single mark 
 
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
+1. The application shows the highest and lowest mark, but doesn't show which student achieved these. It would be beneficial to add this function.
 2. Improvement, Extension or limitation
 3. Improvement, Extension or limitation
 4. Improvement, Extension or limitation
