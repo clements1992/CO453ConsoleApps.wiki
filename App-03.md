@@ -40,7 +40,7 @@ The first version of this application will allow a tutor to enter a single mark 
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
 1. The application shows the highest and lowest mark, but doesn't show which student achieved these. It would be beneficial to add this function.
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+2. I haven't added a web front end yet. The application will be much more user friendly with a GUI.
+3. If a mistake is made inputting a students grades there's no way of deleting this. This could be amended to add a function to delete the previous singular grade and retype it.
+4. The application makes you input all student marks. This should be amended to add a search function for individual students.
+5. The application makes you output all student marks. This should be amended to add a search function for individual students.
