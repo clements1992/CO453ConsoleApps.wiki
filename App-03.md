@@ -20,7 +20,7 @@ The first version of this application will allow a tutor to enter a single mark 
 | 0-39 | F | Fail |
 ## Design
 ### UML: Use Case Diagram (12 Marks)
-
+![UML Case Diagram](https://github.com/clements1992/CO453ConsoleApps/blob/master/ConsoleAppProject/TestingImages/app3umlcasediagram.png)
 ### UML: Class Diagram (16 Marks)
 ![UML Class Diagram](https://github.com/clements1992/CO453ConsoleApps/blob/master/ConsoleAppProject/TestingImages/App3%20UML%20Class%20Diagram.png)
 ## Testing
